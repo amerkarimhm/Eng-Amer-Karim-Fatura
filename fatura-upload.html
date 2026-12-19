@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فاتورة — قسّم الحساب بالعدل | Eng Amer Karim · AK125</title>
+<meta name="description" content="فاتورة: ضيف الناس والأصناف، حدّد مين شارك في إيه، وحطّ البقشيش — والصفحة تقسم الحساب بالعدل وتقول كل واحد يدفع كام.">
+<meta name="author" content="Eng Amer Karim">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Eng Amer Karim",
+  "identifier": "AK125",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "sameAs": [
+    "https://github.com/amerkarim114-hab",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://cv-amer.vercel.app/"
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#eef3f1; --dim:#9fb3ae; --mint:#5fe0b0; --amber:#f2c14e;
+    --bg:#0b1512; --bg2:#101d19; --line:rgba(95,224,176,.2); --paper:#f7f3e6;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(880px 500px at 84% -8%, rgba(95,224,176,.14), transparent 62%),
+      radial-gradient(720px 440px at 4% 106%, rgba(242,193,78,.10), transparent 60%),
+      linear-gradient(180deg,var(--bg) 0%, var(--bg2) 60%, #08100e 100%);
+    color:var(--ink); min-height:100vh;
+    font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--mint); text-decoration:none}
+  a:hover{text-decoration:underline}
+  header.site{
+    position:sticky; top:0; z-index:20;
+    display:flex; align-items:center; justify-content:space-between; gap:14px;
+    padding:13px clamp(14px,4vw,42px);
+    border-bottom:1px solid var(--line); background:rgba(8,16,14,.8); backdrop-filter:blur(9px);
+  }
+  .brand{display:flex; align-items:center; gap:10px; font-size:15px}
+  .brand .seal{
+    width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+    background:linear-gradient(145deg,#5fe0b0,#2b9c78); color:#06120e; font-weight:800; font-size:12px;
+  }
+  nav.top{display:flex; gap:4px; flex-wrap:wrap}
+  nav.top a{font-size:13px; color:var(--dim); padding:6px 10px; border-radius:8px}
+  nav.top a:hover{color:var(--ink); background:rgba(95,224,176,.1); text-decoration:none}
+
+  .scene-wrap{padding:clamp(10px,2vw,18px) clamp(10px,3vw,30px) 0}
+  #scene{width:100%; height:clamp(150px,22vw,220px); display:block; border-radius:14px; border:1px solid var(--line); background:#07120f}
+  .scene-cap{display:flex; justify-content:space-between; gap:12px; padding:8px 4px 0; font-size:12.5px; color:var(--dim)}
+
+  main{max-width:1060px; margin:0 auto; padding:0 clamp(12px,3vw,24px) 60px}
+  .hero{padding:clamp(18px,4vw,34px) 0 4px; text-align:center}
+  h1{font-size:clamp(28px,5.6vw,48px); margin:0 0 10px; font-weight:800;
+     background:linear-gradient(180deg,#f2fbf7,#5fe0b0 78%); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .hero p{margin:0 auto; max-width:620px; color:var(--dim); font-size:clamp(14px,2.1vw,16.5px); line-height:1.95}
+
+  .cols{display:grid; grid-template-columns:1.15fr .85fr; gap:16px; margin-top:18px; align-items:start}
+  @media (max-width:820px){ .cols{grid-template-columns:1fr} }
+
+  .panel{padding:clamp(14px,2.6vw,20px); border:1px solid var(--line); border-radius:14px; background:rgba(255,255,255,.035)}
+  .panel h2{font-size:13.5px; margin:0 0 10px; color:var(--mint); letter-spacing:.3px}
+  .panel h2 .n{color:var(--dim); font-weight:500}
+  input[type=text], input[type=number]{
+    font-family:inherit; font-size:14.5px; color:var(--ink); background:#08140f;
+    border:1px solid var(--line); border-radius:10px; padding:10px 12px; width:100%;
+  }
+  input:focus{outline:2px solid rgba(95,224,176,.5); outline-offset:1px}
+  .inline{display:flex; gap:8px; flex-wrap:wrap}
+  .inline input{flex:1 1 130px; min-width:110px}
+  .btn{
+    cursor:pointer; font-family:inherit; font-size:14.5px; font-weight:700; padding:10px 18px; border-radius:10px;
+    border:1px solid rgba(95,224,176,.6); color:#04140f; background:linear-gradient(180deg,#9df3d1,#45c79a);
+    transition:transform .14s;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn.ghost{background:transparent; color:var(--ink); border-color:var(--line); font-weight:500; font-size:13px; padding:8px 13px}
+  .btn.ghost:hover{background:rgba(95,224,176,.09)}
+  .btn.tiny{font-size:12px; padding:5px 10px; border-radius:8px}
+
+  .people{display:flex; flex-wrap:wrap; gap:7px; margin-top:10px}
+  .pchip{display:inline-flex; align-items:center; gap:6px; font-size:13px; padding:6px 10px; border-radius:999px;
+         border:1px solid var(--line); background:rgba(95,224,176,.07)}
+  .pchip button{background:none; border:none; color:var(--dim); cursor:pointer; font-size:14px; line-height:1; padding:0}
+  .pchip button:hover{color:#ff9d9d}
+
+  table.items{width:100%; border-collapse:collapse; margin-top:10px; font-size:13.5px}
+  table.items th{color:var(--dim); font-weight:600; font-size:11.5px; text-align:right; padding:6px 4px; border-bottom:1px solid var(--line)}
+  table.items td{padding:7px 4px; border-bottom:1px solid rgba(255,255,255,.05); vertical-align:top}
+  table.items td.price{font-family:ui-monospace,monospace; color:var(--amber); white-space:nowrap}
+  .shares{display:flex; flex-wrap:wrap; gap:4px}
+  .share{font-size:11.5px; padding:3px 7px; border-radius:999px; border:1px solid var(--line); color:var(--dim); cursor:pointer; background:transparent; font-family:inherit}
+  .share[aria-pressed="true"]{background:rgba(95,224,176,.2); border-color:rgba(95,224,176,.6); color:#eafff7}
+  .empty{color:var(--dim); font-size:13px; padding:12px 2px}
+
+  .receipt{
+    background:var(--paper); color:#22201a; border-radius:12px; padding:18px 16px 16px;
+    box-shadow:0 20px 46px -30px rgba(0,0,0,.9);
+    font-family:ui-monospace,Menlo,Consolas,monospace;
+    position:relative;
+  }
+  .receipt::after{
+    content:""; position:absolute; left:0; right:0; bottom:-8px; height:8px;
+    background:repeating-linear-gradient(135deg, var(--paper) 0 6px, transparent 6px 12px);
+  }
+  .receipt h3{margin:0 0 4px; font-size:15px; text-align:center; letter-spacing:.5px}
+  .receipt .sub{text-align:center; font-size:11px; color:#6b6558; margin-bottom:12px}
+  .rc-line{display:flex; justify-content:space-between; gap:10px; font-size:13px; padding:5px 0; border-bottom:1px dashed #cfc7b4}
+  .rc-line:last-of-type{border-bottom:none}
+  .rc-line.total{font-weight:800; font-size:15px; border-top:2px solid #22201a; margin-top:8px; padding-top:9px; border-bottom:none}
+  .rc-line .who{color:#4b463c}
+  .rc-head{font-size:11.5px; color:#6b6558; margin:12px 0 4px; letter-spacing:.4px}
+  .transfer{font-size:12.5px; padding:4px 0; color:#2b2a22}
+  .toast{
+    position:fixed; inset-inline:0; bottom:20px; margin:auto; width:max-content; max-width:90vw;
+    padding:10px 18px; border-radius:999px; font-size:14px; z-index:60; pointer-events:none;
+    background:rgba(6,20,15,.96); border:1px solid var(--line); color:var(--ink);
+    opacity:0; transform:translateY(10px); transition:.25s;
+  }
+  .toast.on{opacity:1; transform:none}
+  .actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px}
+  .hint{font-size:12px; color:var(--dim); margin-top:10px; line-height:1.7}
+
+  section.about{margin-top:32px}
+  section.about h2{font-size:17px; color:var(--mint); margin:0 0 10px}
+  section.about p{color:var(--dim); line-height:1.95; font-size:14.5px; margin:0 0 10px}
+  .grid3{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-top:14px}
+  .card{padding:15px; border-radius:12px; border:1px solid var(--line); background:rgba(255,255,255,.025)}
+  .card b{display:block; margin-bottom:6px; font-size:14px}
+  .card span{color:var(--dim); font-size:13px; line-height:1.85}
+
+  footer.site{
+    border-top:1px solid var(--line); padding:22px clamp(14px,4vw,42px);
+    display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:center;
+    color:var(--dim); font-size:13px;
+  }
+  footer.site .links{display:flex; gap:14px; flex-wrap:wrap}
+  @media (max-width:560px){ .brand .txt{display:none} }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="brand">
+    <div class="seal">AK</div>
+    <span class="txt">Eng Amer Karim · AK125</span>
+    <span style="color:var(--mint); font-weight:700">فاتورة</span>
+  </div>
+  <nav class="top">
+    <a href="#setup">الحساب</a>
+    <a href="#result">النتيجة</a>
+    <a href="#about">عن المشروع</a>
+  </nav>
+</header>
+
+<div class="scene-wrap">
+  <canvas id="scene" aria-label="مشهد: ماكينة كاشير بتطبع فاتورة على رخامة، وجنبها شوية عملات معدنية"></canvas>
+  <div class="scene-cap">
+    <span>فاتورة بتطلع من الماكينة على رخامة — كل سطر ليه صاحبه</span>
+    <span id="clock">—</span>
+  </div>
+</div>
+
+<main>
+  <div class="hero">
+    <h1>فاتورة</h1>
+    <p>ضيف الناس، ضيف الأصناف، حدّد مين شارك في كل صنف، وحطّ البقشيش — والصفحة تقول كل واحد يدفع كام بالظبط، ومين يدفع لمين.</p>
+  </div>
+
+  <div class="cols" id="setup">
+    <div>
+      <section class="panel">
+        <h2>1) الناس <span class="n">— اكتب اسم أو سيبه فاضي</span></h2>
+        <div class="inline">
+          <input type="text" id="personName" placeholder="اسم الشخص" autocomplete="off">
+          <button class="btn" id="addPerson">ضيف شخص</button>
+        </div>
+        <div class="people" id="people"></div>
+      </section>
+
+      <section class="panel" style="margin-top:14px">
+        <h2>2) الأصناف <span class="n">— الاسم والسعر، ومين شارك</span></h2>
+        <div class="inline">
+          <input type="text" id="itemName" placeholder="الصنف (مثلاً: بيتزا)" autocomplete="off">
+          <input type="number" id="itemPrice" placeholder="السعر" min="0" step="0.5">
+          <button class="btn" id="addItem">ضيف صنف</button>
+        </div>
+        <div id="itemsWrap"><div class="empty" id="itemsEmpty">لسه مفيش أصناف.</div></div>
+      </section>
+
+      <section class="panel" style="margin-top:14px">
+        <h2>3) البقشيش ومين دفع</h2>
+        <div class="inline">
+          <input type="number" id="tip" placeholder="بقشيش %" min="0" max="50" step="1" value="10">
+          <select id="payer" style="font-family:inherit;font-size:14.5px;color:var(--ink);background:#08140f;border:1px solid var(--line);border-radius:10px;padding:10px 12px;flex:1 1 160px"></select>
+        </div>
+        <div class="hint">البقشيش بيتوزّع بنسبة اللي كل واحد أخده، مش بالتساوي — كده اللي أخد أكتر يدفع أكتر.</div>
+        <div class="actions">
+          <button class="btn" id="calc">احسب الحساب</button>
+          <button class="btn ghost" id="reset">ابدأ من الأول</button>
+          <button class="btn ghost" id="sound" aria-pressed="true">الصوت: مفتوح</button>
+        </div>
+      </section>
+    </div>
+
+    <div id="result">
+      <div class="receipt" id="receipt">
+        <h3>فاتورة</h3>
+        <div class="sub">Eng Amer Karim · AK125</div>
+        <div id="rcBody"><div class="empty" style="color:#6b6558">ضيف الناس والأصناف، وبعدين دوس «احسب الحساب».</div></div>
+      </div>
+      <div class="actions">
+        <button class="btn ghost" id="copy">انسخ النتيجة</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <h2>عن فاتورة</h2>
+    <p>فاتورة بتقسم الحساب بالعدل مش بالتساوي: كل صنف بيتقسم على اللي شاركوا فيه بس، والبقشيش بيتوزّع بنسبة نصيب كل واحد، وفي الآخر بيطلعلك مين يدفع لمين بالمبلغ بالظبط — بأقل عدد تحويلات ممكنة. الأرقام بتتقرب لأقرب قرش والتقريب بيتظبط عشان المجموع يطلع مظبوط.</p>
+    <div class="grid3">
+      <div class="card"><b>تقسيم عادل</b><span>اللي مش واخد حاجة مش بيدفع فيها، حتى لو كان على الترابيزة.</span></div>
+      <div class="card"><b>بقشيش بالنِسَب</b><span>كل واحد بيدفع بقشيش على قد اللي أخده.</span></div>
+      <div class="card"><b>تحويلات قليلة</b><span>النتيجة بتقول مين يدفع لمين، مش بس كل واحد مدين بكام.</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div>Eng Amer Karim · AK125</div>
+  <div class="links">
+    <a href="https://cv-amer.vercel.app/" target="_blank" rel="noopener">السيرة</a>
+    <a href="https://github.com/amerkarim114-hab" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.youtube.com/@Elfolazy" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/amer_karim181/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var state = {
+    people: [],       /* {id, name} */
+    items: [],        /* {id, name, price, shared:[ids]} */
+    tip: 10,
+    payer: null,
+    result: null
+  };
+  var nextId = 1;
+  var soundOn = true;
+
+  var elPeople = document.getElementById("people");
+  var elItemsWrap = document.getElementById("itemsWrap");
+  var elPayer = document.getElementById("payer");
+  var elBody = document.getElementById("rcBody");
+  var elToast = document.getElementById("toast");
+
+  function toast(t){
+    elToast.textContent = t;
+    elToast.classList.add("on");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ elToast.classList.remove("on"); }, 1700);
+  }
+  var actx = null;
+  function beep(f, d){
+    if (!soundOn) return;
+    try{
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      var t = actx.currentTime, o = actx.createOscillator(), g = actx.createGain();
+      o.type = "square"; o.frequency.value = f || 520;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.06, t + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + (d || 0.16));
+      o.connect(g); g.connect(actx.destination); o.start(t); o.stop(t + (d || 0.18));
+    }catch(e){}
+  }
+
+  function money(n){
+    var v = Math.round((n + Number.EPSILON) * 100) / 100;
+    return v.toFixed(2);
+  }
+  function personLabel(p, i){ return p.name && p.name.trim() ? p.name.trim() : ("شخص " + (i + 1)); }
+
+  /* ---------- people ---------- */
+  function addPerson(name){
+    var p = { id: nextId++, name: (name || "").trim() };
+    state.people.push(p);
+    if (!state.payer) state.payer = p.id;
+    beep(620);
+    renderAll();
+    return p;
+  }
+  function removePerson(id){
+    state.people = state.people.filter(function(p){ return p.id !== id; });
+    state.items.forEach(function(it){
+      it.shared = it.shared.filter(function(s){ return s !== id; });
+    });
+    if (state.payer === id) state.payer = state.people.length ? state.people[0].id : null;
+    beep(380);
+    renderAll();
+  }
+
+  /* ---------- items ---------- */
+  function addItem(name, price){
+    var p = Number(price);
+    if (!name || !name.trim()){ toast("اكتب اسم الصنف"); return null; }
+    if (!isFinite(p) || p <= 0){ toast("اكتب سعر أكبر من صفر"); return null; }
+    if (!state.people.length){ toast("ضيف شخص واحد على الأقل الأول"); return null; }
+    var it = {
+      id: nextId++, name: name.trim(), price: p,
+      shared: state.people.map(function(x){ return x.id; })
+    };
+    state.items.push(it);
+    beep(700);
+    renderAll();
+    return it;
+  }
+  function removeItem(id){
+    state.items = state.items.filter(function(i){ return i.id !== id; });
+    beep(360);
+    renderAll();
+  }
+  function toggleShare(itemId, personId){
+    var it = state.items.find(function(i){ return i.id === itemId; });
+    if (!it) return;
+    var at = it.shared.indexOf(personId);
+    if (at > -1) it.shared.splice(at, 1);
+    else it.shared.push(personId);
+    beep(480, 0.09);
+    renderAll();
+  }
+
+  /* ---------- rendering ---------- */
+  function renderPeople(){
+    elPeople.innerHTML = "";
+    if (!state.people.length){
+      elPeople.innerHTML = '<span class="empty">لسه مفيش حد. اكتب اسم ودوس «ضيف شخص».</span>';
+      return;
+    }
+    state.people.forEach(function(p, i){
+      var chip = document.createElement("span");
+      chip.className = "pchip";
+      var t = document.createElement("span");
+      t.textContent = personLabel(p, i);
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = "×"; b.title = "شيل";
+      b.addEventListener("click", function(){ removePerson(p.id); });
+      chip.appendChild(t); chip.appendChild(b);
+      elPeople.appendChild(chip);
+    });
+  }
+
+  function renderPayer(){
+    elPayer.innerHTML = "";
+    if (!state.people.length){
+      var o = document.createElement("option");
+      o.textContent = "مفيش حد دفع"; o.value = "";
+      elPayer.appendChild(o);
+      return;
+    }
+    state.people.forEach(function(p, i){
+      var o = document.createElement("option");
+      o.value = String(p.id);
+      o.textContent = "دفع: " + personLabel(p, i);
+      if (state.payer === p.id) o.selected = true;
+      elPayer.appendChild(o);
+    });
+  }
+
+  function renderItems(){
+    if (!state.items.length){
+      elItemsWrap.innerHTML = '<div class="empty">لسه مفيش أصناف.</div>';
+      return;
+    }
+    var tbl = document.createElement("table");
+    tbl.className = "items";
+    var thead = document.createElement("thead");
+    thead.innerHTML = "<tr><th>الصنف</th><th>السعر</th><th>مين شارك</th><th></th></tr>";
+    tbl.appendChild(thead);
+    var tb = document.createElement("tbody");
+    state.items.forEach(function(it){
+      var tr = document.createElement("tr");
+
+      var td1 = document.createElement("td");
+      td1.textContent = it.name;
+
+      var td2 = document.createElement("td");
+      td2.className = "price";
+      td2.textContent = money(it.price);
+
+      var td3 = document.createElement("td");
+      var wrap = document.createElement("div");
+      wrap.className = "shares";
+      state.people.forEach(function(p, i){
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "share";
+        b.textContent = personLabel(p, i);
+        b.setAttribute("aria-pressed", it.shared.indexOf(p.id) > -1 ? "true" : "false");
+        b.addEventListener("click", function(){ toggleShare(it.id, p.id); });
+        wrap.appendChild(b);
+      });
+      if (!it.shared.length){
+        var w = document.createElement("span");
+        w.style.color = "#ff9d9d"; w.style.fontSize = "11.5px";
+        w.textContent = "محدش شارك — مش هيتحسب";
+        wrap.appendChild(w);
+      }
+      td3.appendChild(wrap);
+
+      var td4 = document.createElement("td");
+      var del = document.createElement("button");
+      del.type = "button"; del.className = "btn ghost tiny"; del.textContent = "شيل";
+      del.addEventListener("click", function(){ removeItem(it.id); });
+      td4.appendChild(del);
+
+      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tr.appendChild(td4);
+      tb.appendChild(tr);
+    });
+    tbl.appendChild(tb);
+    elItemsWrap.innerHTML = "";
+    elItemsWrap.appendChild(tbl);
+  }
+
+  function renderAll(){
+    renderPeople(); renderPayer(); renderItems();
+    if (state.result) calc(true);
+  }
+
+  /* ---------- the math ---------- */
+  function compute(){
+    var people = state.people;
+    if (!people.length || !state.items.length) return null;
+
+    var sub = {};
+    people.forEach(function(p){ sub[p.id] = 0; });
+
+    var itemsOut = [];
+    state.items.forEach(function(it){
+      var sharers = it.shared.filter(function(id){ return sub.hasOwnProperty(id); });
+      if (!sharers.length) return;
+      var each = it.price / sharers.length;
+      sharers.forEach(function(id){ sub[id] += each; });
+      itemsOut.push({ name: it.name, price: it.price, sharers: sharers.length, each: each });
+    });
+
+    var subtotal = 0;
+    people.forEach(function(p){ subtotal += sub[p.id]; });
+    if (subtotal <= 0) return null;
+
+    var tipPct = Math.max(0, Number(state.tip) || 0);
+    var tipTotal = subtotal * tipPct / 100;
+    var grand = subtotal + tipTotal;
+
+    /* per-person with tip proportional to their subtotal, rounded to cents, then fix drift */
+    var rows = people.map(function(p, i){
+      var raw = sub[p.id] + (sub[p.id] / subtotal) * tipTotal;
+      return { id: p.id, label: personLabel(p, i), sub: sub[p.id], total: Math.round(raw * 100) / 100 };
+    });
+    var sum = rows.reduce(function(a, r){ return a + r.total; }, 0);
+    var drift = Math.round((grand - sum) * 100) / 100;
+    if (Math.abs(drift) >= 0.01 && rows.length){
+      var biggest = rows.slice().sort(function(a, b){ return b.total - a.total; })[0];
+      biggest.total = Math.round((biggest.total + drift) * 100) / 100;
+    }
+
+    /* transfers: everyone pays the payer */
+    var payerId = state.payer || (people[0] && people[0].id);
+    var transfers = rows.filter(function(r){ return r.id !== payerId; })
+      .map(function(r){ return { from: r.label, to: "اللي دفع", amount: r.total }; })
+      .filter(function(t){ return t.amount > 0.004; });
+
+    return {
+      rows: rows, items: itemsOut, subtotal: subtotal, tipPct: tipPct,
+      tipTotal: tipTotal, grand: grand, payerId: payerId, transfers: transfers
+    };
+  }
+
+  function calc(silent){
+    var r = compute();
+    state.result = r;
+    if (!r){
+      elBody.innerHTML = '<div class="empty" style="color:#6b6558">محتاج شخص واحد على الأقل وصنف واحد بسعر، وبعدين دوس «احسب الحساب».</div>';
+      return null;
+    }
+    var h = "";
+    h += '<div class="rc-head">الأصناف</div>';
+    r.items.forEach(function(it){
+      h += '<div class="rc-line"><span>' + esc(it.name) + '</span><span>' + money(it.price) + '</span></div>';
+      h += '<div class="rc-line" style="border-bottom:none;padding-top:0"><span class="who" style="font-size:11.5px">' +
+           it.sharers + ' مشارك · ' + money(it.each) + ' لكل واحد</span><span></span></div>';
+    });
+    h += '<div class="rc-line total"><span>المجموع</span><span>' + money(r.subtotal) + '</span></div>';
+    h += '<div class="rc-line"><span>بقشيش ' + r.tipPct + '%</span><span>' + money(r.tipTotal) + '</span></div>';
+    h += '<div class="rc-line total"><span>الإجمالي</span><span>' + money(r.grand) + '</span></div>';
+    h += '<div class="rc-head">كل واحد يدفع</div>';
+    r.rows.forEach(function(row){
+      h += '<div class="rc-line"><span class="who">' + esc(row.label) + '</span><span>' + money(row.total) + '</span></div>';
+    });
+    h += '<div class="rc-head">مين يدفع لمين</div>';
+    if (!r.transfers.length){
+      h += '<div class="transfer">مفيش تحويلات — كله متظبط.</div>';
+    } else {
+      r.transfers.forEach(function(t){
+        h += '<div class="transfer">' + esc(t.from) + ' ← ' + money(t.amount) + '</div>';
+      });
+    }
+    elBody.innerHTML = h;
+    if (!silent){ beep(720); setTimeout(function(){ beep(900, 0.12); }, 110); }
+    return r;
+  }
+
+  function esc(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+
+  function resultText(){
+    var r = state.result;
+    if (!r) return "فاتورة — لسه مفيش حساب\nEng Amer Karim · AK125";
+    var lines = ["فاتورة", "Eng Amer Karim · AK125", ""];
+    r.items.forEach(function(it){ lines.push(it.name + " — " + money(it.price) + " (" + it.sharers + " مشارك)"); });
+    lines.push("");
+    lines.push("المجموع: " + money(r.subtotal));
+    lines.push("بقشيش " + r.tipPct + "%: " + money(r.tipTotal));
+    lines.push("الإجمالي: " + money(r.grand));
+    lines.push("");
+    r.rows.forEach(function(row){ lines.push(row.label + ": " + money(row.total)); });
+    lines.push("");
+    lines.push("التحويلات:");
+    if (!r.transfers.length) lines.push("مفيش");
+    else r.transfers.forEach(function(t){ lines.push(t.from + " ← " + money(t.amount)); });
+    return lines.join("\n");
+  }
+
+  /* ---------- wiring ---------- */
+  document.getElementById("addPerson").addEventListener("click", function(){
+    var inp = document.getElementById("personName");
+    addPerson(inp.value);
+    inp.value = ""; inp.focus();
+  });
+  document.getElementById("personName").addEventListener("keydown", function(e){
+    if (e.key === "Enter"){
+      addPerson(this.value); this.value = "";
+    }
+  });
+  document.getElementById("addItem").addEventListener("click", function(){
+    var n = document.getElementById("itemName"), p = document.getElementById("itemPrice");
+    var it = addItem(n.value, p.value);
+    if (it){ n.value = ""; p.value = ""; n.focus(); }
+  });
+  document.getElementById("itemPrice").addEventListener("keydown", function(e){
+    if (e.key === "Enter") document.getElementById("addItem").click();
+  });
+  document.getElementById("tip").addEventListener("input", function(){
+    state.tip = Math.max(0, Math.min(50, Number(this.value) || 0));
+    if (state.result) calc(true);
+  });
+  elPayer.addEventListener("change", function(){
+    state.payer = this.value ? Number(this.value) : null;
+    if (state.result) calc(true);
+  });
+  document.getElementById("calc").addEventListener("click", function(){
+    var r = calc(false);
+    if (!r) toast("محتاج شخص وصنف الأول");
+    else toast("الحساب اتظبط");
+  });
+  document.getElementById("reset").addEventListener("click", function(){
+    state.people = []; state.items = []; state.payer = null; state.result = null; state.tip = 10;
+    document.getElementById("tip").value = "10";
+    elBody.innerHTML = '<div class="empty" style="color:#6b6558">ضيف الناس والأصناف، وبعدين دوس «احسب الحساب».</div>';
+    beep(320, 0.2); renderAll(); toast("اتصفّر");
+  });
+  document.getElementById("copy").addEventListener("click", function(){
+    var txt = resultText();
+    function ok(){ toast("اتنسخ — جاهز تبعته"); }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(ok, function(){ fb(txt, ok); });
+    } else fb(txt, ok);
+  });
+  function fb(txt, ok){
+    var ta = document.createElement("textarea");
+    ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); ok(); }catch(e){ toast("مش قادر ينسخ من المتصفح ده"); }
+    document.body.removeChild(ta);
+  }
+  var sBtn = document.getElementById("sound");
+  sBtn.addEventListener("click", function(){
+    soundOn = !soundOn;
+    sBtn.textContent = "الصوت: " + (soundOn ? "مفتوح" : "مقفول");
+    sBtn.setAttribute("aria-pressed", soundOn ? "true" : "false");
+    if (soundOn) beep(700, 0.12);
+  });
+
+  function tick(){
+    var d = new Date();
+    document.getElementById("clock").textContent =
+      String(d.getHours()).padStart(2,"0") + ":" + String(d.getMinutes()).padStart(2,"0");
+  }
+  tick(); setInterval(tick, 20000);
+
+  /* ---------- scene ---------- */
+  var cv = document.getElementById("scene");
+  var ctx = cv.getContext("2d");
+  var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+  var raf = 0, t0 = performance.now();
+
+  function size(){
+    var r = cv.getBoundingClientRect();
+    W = Math.max(320, Math.round(r.width));
+    H = Math.max(140, Math.round(r.height));
+    cv.width = Math.round(W*DPR); cv.height = Math.round(H*DPR);
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+    ctx.direction = "ltr";
+  }
+
+  function draw(now){
+    var t = (now - t0)/1000;
+    ctx.clearRect(0,0,W,H);
+
+    var wall = ctx.createLinearGradient(0,0,0,H);
+    wall.addColorStop(0,"#0d1f1a"); wall.addColorStop(1,"#08120f");
+    ctx.fillStyle = wall; ctx.fillRect(0,0,W,H);
+
+    var glow = ctx.createRadialGradient(W*0.24,H*0.3,8,W*0.24,H*0.3,W*0.5);
+    glow.addColorStop(0,"rgba(95,224,176,0.18)"); glow.addColorStop(1,"rgba(95,224,176,0)");
+    ctx.fillStyle = glow; ctx.fillRect(0,0,W,H);
+
+    /* counter */
+    var cy = H*0.72;
+    var counter = ctx.createLinearGradient(0,cy,0,H);
+    counter.addColorStop(0,"#20302b"); counter.addColorStop(1,"#0f1a17");
+    ctx.fillStyle = counter; ctx.fillRect(0,cy,W,H-cy);
+    ctx.fillStyle = "rgba(95,224,176,0.12)"; ctx.fillRect(0,cy,W,1.5);
+
+    /* plate with a cup on the counter */
+    ctx.beginPath();
+    ctx.ellipse(W*0.14, cy+H*0.055, Math.min(W*0.075, 46), Math.min(H*0.030, 13), 0, 0, Math.PI*2);
+    ctx.fillStyle = "rgba(232,240,236,0.85)"; ctx.fill();
+    ctx.beginPath();
+    ctx.ellipse(W*0.14, cy+H*0.052, Math.min(W*0.045, 28), Math.min(H*0.018, 8), 0, 0, Math.PI*2);
+    ctx.fillStyle = "rgba(200,214,208,0.55)"; ctx.fill();
+    ctx.fillStyle = "#e9e2cf";
+    ctx.fillRect(W*0.105, cy+H*0.005, Math.min(W*0.020, 13), Math.min(H*0.045, 11));
+    ctx.strokeStyle = "rgba(255,255,255,0.35)"; ctx.lineWidth = 1;
+    ctx.strokeRect(W*0.105, cy+H*0.005, Math.min(W*0.020, 13), Math.min(H*0.045, 11));
+
+    /* card terminal */
+    var tx = W*0.30, tw2 = Math.min(W*0.075, 46), th2 = Math.min(H*0.075, 20);
+    ctx.fillStyle = "#1b2a25"; ctx.strokeStyle = "rgba(95,224,176,0.30)"; ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    ctx.roundRect ? ctx.roundRect(tx, cy - th2, tw2, th2, 4) : ctx.rect(tx, cy - th2, tw2, th2);
+    ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "rgba(95,224,176,0.55)";
+    ctx.fillRect(tx + tw2*0.16, cy - th2*0.72, tw2*0.5, th2*0.34);
+
+    /* receipt printer */
+    var px = W*0.60, pw = Math.min(W*0.24, 150), ph = Math.min(H*0.32, 62);
+    ctx.fillStyle = "#16241f"; ctx.strokeStyle = "rgba(95,224,176,0.35)"; ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.roundRect ? ctx.roundRect(px, cy-ph, pw, ph, 6) : ctx.rect(px, cy-ph, pw, ph);
+    ctx.fill(); ctx.stroke();
+
+    /* paper coming out */
+    var paperW = pw*0.66;
+    var slide = (Math.sin(t*0.8)*0.5 + 0.5) * Math.min(H*0.22, 40);
+    var paperH = Math.min(H*0.34, 62) + slide;
+    var ppx = px + (pw - paperW)/2, ppy = cy - ph + 6 - paperH + 14;
+    ctx.fillStyle = "#f4efdf";
+    ctx.fillRect(ppx, ppy, paperW, paperH);
+    ctx.strokeStyle = "rgba(0,0,0,0.10)"; ctx.lineWidth = 1;
+    for (var l = 0; l < 7; l++){
+      var ly = ppy + 10 + l*8;
+      if (ly > ppy + paperH - 4) break;
+      ctx.beginPath();
+      ctx.moveTo(ppx+5, ly); ctx.lineTo(ppx + paperW - 5 - (l%3)*6, ly);
+      ctx.stroke();
+    }
+    /* jagged bottom */
+    ctx.fillStyle = "#f4efdf";
+    for (var k = 0; k < paperW; k += 6){
+      ctx.beginPath();
+      ctx.moveTo(ppx+k, ppy+paperH);
+      ctx.lineTo(ppx+k+3, ppy+paperH+3);
+      ctx.lineTo(ppx+k+6, ppy+paperH);
+      ctx.closePath(); ctx.fill();
+    }
+
+    /* coins */
+    var coins = [[W*0.18, cy+6, 11],[W*0.28, cy+10, 9],[W*0.34, cy+3, 7]];
+    coins.forEach(function(c, i){
+      ctx.beginPath();
+      ctx.ellipse(c[0], c[1], c[2], c[2]*0.55, 0, 0, Math.PI*2);
+      ctx.fillStyle = i===0 ? "rgba(242,193,78,0.9)" : "rgba(242,193,78,0.75)";
+      ctx.fill();
+      ctx.beginPath();
+      ctx.ellipse(c[0], c[1]-1.5, c[2]*0.7, c[2]*0.32, 0, 0, Math.PI*2);
+      ctx.fillStyle = "rgba(255,235,170,0.55)"; ctx.fill();
+    });
+
+    /* sparkle on the paper edge */
+    var sp = 0.4 + 0.6*Math.abs(Math.sin(t*1.7));
+    ctx.beginPath();
+    ctx.arc(ppx + paperW*0.7, ppy + 6, 1.8, 0, Math.PI*2);
+    ctx.fillStyle = "rgba(95,224,176,"+sp.toFixed(2)+")"; ctx.fill();
+
+    /* vignette */
+    var vig = ctx.createRadialGradient(W/2,H*0.5,H*0.24,W/2,H*0.5,H*0.98);
+    vig.addColorStop(0,"rgba(0,0,0,0)"); vig.addColorStop(1,"rgba(0,0,0,0.5)");
+    ctx.fillStyle = vig; ctx.fillRect(0,0,W,H);
+
+    raf = requestAnimationFrame(draw);
+  }
+
+  window.addEventListener("resize", function(){
+    cancelAnimationFrame(raf); size(); raf = requestAnimationFrame(draw);
+  });
+  size(); raf = requestAnimationFrame(draw);
+
+  /* test hook */
+  window.__fatura = {
+    state: state,
+    addPerson: addPerson,
+    addItem: addItem,
+    share: toggleShare,
+    setTip: function(v){ state.tip = v; document.getElementById("tip").value = String(v); if (state.result) calc(true); },
+    setPayer: function(id){ state.payer = id; renderPayer(); if (state.result) calc(true); },
+    calc: function(){ return calc(true); },
+    compute: compute,
+    money: money,
+    text: resultText
+  };
+
+  /* a small example so the page is never empty on first look */
+  addPerson(""); addPerson(""); addPerson("");
+  addItem("بيتزا كبيرة", 180);
+  addItem("سلطة", 60);
+  addItem("مياه", 20);
+  if (state.items[1]) state.items[1].shared = state.items[1].shared.slice(0, 2);
+  calc(true);
+  renderAll();
+})();
+</script>
+</body>
+</html>
